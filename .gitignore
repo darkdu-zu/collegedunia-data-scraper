@@ -1,0 +1,33 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+share/
+include/
+pyvenv.cfg
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Scraper Output & State Files
+# We ignore new outputs to keep the repo clean, but we keep the sample data
+college_data_export.csv
+college_data_export.xlsx
+scrape_progress.json
+colleges.csv
+*.log
+
+# IDEs, Editors and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
